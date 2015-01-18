@@ -3,6 +3,6 @@
 1. Download OSGeo4W installer
 2. Add =http://mapwingis-osgeo-repo.storage.googleapis.com= as another repository [[repos.png]]
 3. Select mapwindow in desktop apps [[packages.png]] and install it. OSGeo4W will pull dependencies.
-4. Run it from =C:\\OSGeo4W\\bin= [[mapwindow.png]]
+4. Run it from =C:\\OSGeo4W\\bin= [[mapwindow.png]] [[about.png]]
 
 The OCX uses OSGeo4W stack. However its extra copy resides alongside the app. [[gdal.png]]
